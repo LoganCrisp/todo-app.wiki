@@ -11,3 +11,7 @@
 ## UC5: Login To Profile
 
 ## UC6: Create Account
+
+## UC7: Search Items
+
+## UC8: Filter items 
