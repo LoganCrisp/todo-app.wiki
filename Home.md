@@ -1,3 +1,4 @@
-#Welcome to the todo-app wiki!
+# Welcome to the todo-app wiki!
 
-## [Use Cases](https://github.com/LoganCrisp/todo-app/wiki/Use-Cases)
+## Table of Contents: 
+### [Use Cases](https://github.com/LoganCrisp/todo-app/wiki/Use-Cases)
