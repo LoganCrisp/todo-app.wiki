@@ -14,4 +14,4 @@
 
 ## UC7: Search Items
 
-## UC8: Filter items 
+## UC8: Filter Items 
