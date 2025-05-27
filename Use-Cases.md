@@ -17,3 +17,7 @@
 ## UC8: Filter Items 
 
 ## UC9: Mark Item Completed
+
+## UC10: View Completed Items
+
+## UC10: Put Completed Items Back in List
